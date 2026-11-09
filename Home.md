@@ -1,6 +1,6 @@
 ﻿# Taller de Monitoreo y Observabilidad
 
-**Curso:** Diseño y Arquitectura de Software – Universidad de La Sabana (2026)
+**Curso:** Diseño y Arquitectura de Software – Universidad de La Sabana (2026).
 
 ## Integrante
 
